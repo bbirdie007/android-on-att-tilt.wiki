@@ -6,8 +6,10 @@ Wifi Fixes (try the bash script in the project files, if that does not get WiFi 
 
 SD Card at most 32GB
 
-JumpSPL and HardSPL (sorry, you will need to find them yourself because I accidentally deleted my copy from my computer, and if you find it, post the link(s) in Issues to help me put the files in the project files)
+JumpSPL and HardSPL (check project files or use the links here. [JumpSPL](https://xdaforums.com/t/release-jumpspl-v1-0-or-how-to-cid-unlock-any-device.334667/)[HardSPL](https://xdaforums.com/t/hardspl-v3-07-v3-28-v3-29-and-v3-56-by-jockyw.396922/))
 
 Appropriate USB Cable that supports data
 
 Linux computer (I understand not everyone has a Linux computer, but sorry, that is all I had to work with at the moment)
+
+HTCFlasher if you are on Linux, or KaiserCustomRUU on Windows, I tried using KaiserCustomRUU, but it told me to update, so I used HTCFlasher on my Linux PC
