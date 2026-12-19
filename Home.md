@@ -1,0 +1,1 @@
+Welcome to the wiki, where you can learn more about my work and how you can do this on your AT&T Tilt. By the way, this is a NAND install, so HaRET users, sorry, this is not for you.
