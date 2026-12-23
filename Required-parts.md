@@ -12,4 +12,8 @@ Appropriate USB Cable that supports data
 
 Linux computer (I understand not everyone has a Linux computer, but sorry, that is all I had to work with at the moment)
 
-HTCFlasher if you are on Linux, or KaiserCustomRUU on Windows, I tried using KaiserCustomRUU, but it told me to update, so I used HTCFlasher on my Linux PC
+Kaiser Radio ONLY ROM 1.70.19.09 (in project files)
+
+Required APK Bundle (you must install all apps in this zip archive to get anything useful to work on it)
+
+Optional APK Bundle (you can install the apps in this bundle, like Terminal Emulator or patched News and Weather to enhance the user experience)
