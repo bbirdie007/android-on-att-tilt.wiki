@@ -1,8 +1,8 @@
-Android 2.2 ROM (click "DOWNLOAD RLS15") to download - [Click to open XDA Forums thead](https://xdaforums.com/t/incubus26jcs-super-froyo-2-2-deodexed-rls15-9-3-10.759894)
+Android 2.2 ROM (click "DOWNLOAD RLS15" to download, sorry, the tar file is too big to upload on GitHub) - [Click to open XDA Forums thead](https://xdaforums.com/t/incubus26jcs-super-froyo-2-2-deodexed-rls15-9-3-10.759894)
 
 Kernel 2.6.32.9 (check the project files or [click here to download online from XDA Forums](https://xdaforums.com/t/clemsyns-kaiser-kernel-corner-for-2-6-32-with-ext4-for-data-sd-install.933356/), zipped archive with all uppercase characters)
 
-Wifi Fixes (try the bash script in the project files, if that does not get WiFi working, then install the update in the project files, then run the bash script)
+Wifi Fixes (Read "Fixing the Internet connection", _**DO NOT TRY TURNING ON WIFI YET as Android may cache that WiFi has an issue**_)
 
 SD Card at most 32GB
 
